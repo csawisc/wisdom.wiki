@@ -8,3 +8,4 @@ A Whirlwind Tour of Bias Type
 
 References
 1. Thomas Nield, Essential Math for Data Science, 006.312 Nield 2022 , Fairfax Library
+2. [StatQuest Youtube](https://www.youtube.com/watch?v=sHRBg6BhKjI)
